@@ -1,0 +1,6 @@
+# Webcam capture and image processing
+opencv-python>=4.8
+Pillow>=10.0
+
+# AI-powered card detail extraction (optional — app works without it)
+anthropic>=0.25.0
